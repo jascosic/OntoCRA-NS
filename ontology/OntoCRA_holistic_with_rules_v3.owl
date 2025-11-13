@@ -1,0 +1,1366 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:cra="http://curium-project.eu/cra#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#hasVulnHandlingProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdfs:range rdf:resource="http://curium-project.eu/cra#VulnerabilityHandlingProcess"/>
+    <rdfs:label>has vulnerability handling process</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb56988bd2bd94a5287161a7f06631486">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf8a408ecca5f4c7daa2281552c911035">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N02a88962f48e42ed85c12bffceb36e86"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N54808f953be84b878d94f1b3ca97f0f2">
+    <rdf:first rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdf:rest rdf:nodeID="N06cbf24e4f8c4deb9f83b2b92573cefe"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#SBOMPresent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>SBOMPresent</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="N69b1018480d44ee796ba412fc1a49bde"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0ad0da3eb6bc45d88574b110436098ee">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#PSTV">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdfs:label>PSTV Tool</rdfs:label>
+    <cra:expectedLifetimeYears rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</cra:expectedLifetimeYears>
+    <cra:supportPeriodYears rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</cra:supportPeriodYears>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_SecureDesign"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_TechnicalDocumentation"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_DataProtection"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_SoftwareUpdateMechanism"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_SecurityLogging"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_SBOMTransparency"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_CryptographicControls"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_CommunicationSecurity"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#VU_VulnerabilityHandling"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#VU_SecurityUpdates"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#VU_IncidentReporting"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#VU_PostMarketMonitoring"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_SecureDesign"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_TechnicalDocumentation"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_DataProtection"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_SoftwareUpdateMechanism"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_SecurityLogging"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_CryptographicControls"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_CommunicationSecurity"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#VU_VulnerabilityHandling"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#VU_SecurityUpdates"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#VU_IncidentReporting"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#VU_PostMarketMonitoring"/>
+    <cra:hasTechnicalDocumentation rdf:resource="http://curium-project.eu/cra#PSTV_TD"/>
+    <cra:hasVulnHandlingProcess rdf:resource="http://curium-project.eu/cra#PSTV_VHP"/>
+    <cra:hasIncidentReportingProcess rdf:resource="http://curium-project.eu/cra#PSTV_IRP"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N881b476f3628454087fa3672e90c8440">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#hasSBOM"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="urn:swrl#s"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neab057a58d3e44f99a833e6670b354ab">
+    <rdf:first rdf:nodeID="N303c14ae349245b1b128535bd18e2936"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9d08ae299a3c4c868ddada64d1aa8ad7">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:arguments rdf:nodeID="Nd5206669fce84bd7bdcae120c828c017"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#lessThan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#Grant_DoC_Short_Rule">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>Grant_DoC_Short_Rule</rdfs:label>
+    <rdfs:comment>Lifetime &lt;5 &amp; support ≥ lifetime &amp; artefacts present → DoC + reason.</rdfs:comment>
+    <swrl:body rdf:nodeID="N482352fbbeb34a5489746569631022d3"/>
+    <swrl:head rdf:nodeID="Nc233a16c12dd40e0aa0b6e812ecced84"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N29be3cec27f84822bc4fa596e6583d7a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N719430c918d64f2481825dd296e0afcf"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#DPMA">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdfs:label>DPMA Tool</rdfs:label>
+    <cra:expectedLifetimeYears rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</cra:expectedLifetimeYears>
+    <cra:supportPeriodYears rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</cra:supportPeriodYears>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_SecureDesign"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_TechnicalDocumentation"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_DataProtection"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_SoftwareUpdateMechanism"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_SecurityLogging"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_SBOMTransparency"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_CryptographicControls"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_CommunicationSecurity"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#VU_VulnerabilityHandling"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#VU_SecurityUpdates"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#VU_IncidentReporting"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#VU_PostMarketMonitoring"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_SecureDesign"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_DataProtection"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_SoftwareUpdateMechanism"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_SecurityLogging"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_CryptographicControls"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_CommunicationSecurity"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#VU_VulnerabilityHandling"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#VU_SecurityUpdates"/>
+    <cra:hasSBOM rdf:resource="http://curium-project.eu/cra#DPMA_SBOM"/>
+    <cra:hasVulnHandlingProcess rdf:resource="http://curium-project.eu/cra#DPMA_VHP"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncc5dff6eb03045b3ba9d91bc15e15dd2">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#hasVulnerability"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="urn:swrl#v"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#CRARequirement"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>requirement title/summary</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N54169a05316842b98a59b248cc1d907d">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#supportPeriodYears"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="urn:swrl#sp"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#CyReA_SBOM">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#SBOM"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc10b886c130d446da67060ae208df437">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#hasReason"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="http://curium-project.eu/cra#Reason_MissingSBOM"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N104c82a89720435891ae4462b5fada5e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N114fc5f0c50b479bb78319b6db0a348f"/>
+    <rdf:rest rdf:nodeID="N8b16e08ea0fe47c59df523aa9295b1dc"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N20f54504251e460cac3fb0b9f611e244">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb9e0d5bf957b4c9f8bdeec4d4221e0fb">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#supportPeriodYears"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="urn:swrl#sp"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N78102bc909de4c6f8552f134f440c1ae">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N6591782f795149bca860a52a6575d99c"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6591782f795149bca860a52a6575d99c">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#hasReason"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="http://curium-project.eu/cra#Reason_Compliant"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#hasPostMarketProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdfs:range rdf:resource="http://curium-project.eu/cra#PostMarketProcess"/>
+    <rdfs:label>has post-market process</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#CyReA">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdfs:label>CyReA Tool</rdfs:label>
+    <cra:expectedLifetimeYears rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</cra:expectedLifetimeYears>
+    <cra:supportPeriodYears rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</cra:supportPeriodYears>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_SecureDesign"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_TechnicalDocumentation"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_DataProtection"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_SoftwareUpdateMechanism"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_SecurityLogging"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_SBOMTransparency"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_CryptographicControls"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_CommunicationSecurity"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#VU_VulnerabilityHandling"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#VU_SecurityUpdates"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#VU_IncidentReporting"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#VU_PostMarketMonitoring"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_SecureDesign"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_TechnicalDocumentation"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_DataProtection"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_SoftwareUpdateMechanism"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_SecurityLogging"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_SBOMTransparency"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_CryptographicControls"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_CommunicationSecurity"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#VU_VulnerabilityHandling"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#VU_SecurityUpdates"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#VU_IncidentReporting"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#VU_PostMarketMonitoring"/>
+    <cra:hasSBOM rdf:resource="http://curium-project.eu/cra#CyReA_SBOM"/>
+    <cra:hasTechnicalDocumentation rdf:resource="http://curium-project.eu/cra#CyReA_TD"/>
+    <cra:hasVulnHandlingProcess rdf:resource="http://curium-project.eu/cra#CyReA_VHP"/>
+    <cra:hasIncidentReportingProcess rdf:resource="http://curium-project.eu/cra#CyReA_IRP"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb5a1115e132b4ba586598c0e973ab7cc">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#cvssBaseScore">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#Vulnerability"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:label>CVSS base score</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#CAC_Vuln1">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#Vulnerability"/>
+    <cra:hasKnownExploit rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</cra:hasKnownExploit>
+    <cra:cvssBaseScore rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8.8</cra:cvssBaseScore>
+    <cra:disclosedOn rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-05-10</cra:disclosedOn>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#hasTechnicalDocumentation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdfs:range rdf:resource="http://curium-project.eu/cra#TechnicalDocumentation"/>
+    <rdfs:label>has technical documentation</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#DPRA_SBOM">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#SBOM"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#CAC">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdfs:label>CAC Tool</rdfs:label>
+    <cra:expectedLifetimeYears rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</cra:expectedLifetimeYears>
+    <cra:supportPeriodYears rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</cra:supportPeriodYears>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_SecureDesign"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_TechnicalDocumentation"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_DataProtection"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_SoftwareUpdateMechanism"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_SecurityLogging"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_SBOMTransparency"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_CryptographicControls"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_CommunicationSecurity"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#VU_VulnerabilityHandling"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#VU_SecurityUpdates"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#VU_IncidentReporting"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#VU_PostMarketMonitoring"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_SecureDesign"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_TechnicalDocumentation"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_DataProtection"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_SoftwareUpdateMechanism"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_SecurityLogging"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_CryptographicControls"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_CommunicationSecurity"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#VU_VulnerabilityHandling"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#VU_SecurityUpdates"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#VU_IncidentReporting"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#VU_PostMarketMonitoring"/>
+    <cra:hasSBOM rdf:resource="http://curium-project.eu/cra#CAC_SBOM"/>
+    <cra:hasVulnerability rdf:resource="http://curium-project.eu/cra#CAC_Vuln1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne8725a5002904ad29fb28e67ff5b60ee">
+    <rdf:first rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdf:rest rdf:nodeID="Nbc3d81567c4d44b5885d84804b4e0248"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nffab94652fcf4b028fa12eee918d80bd">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#hasTechnicalDocumentation"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="urn:swrl#d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#VulnerabilityRequirement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Vulnerability Requirement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://curium-project.eu/cra#CRARequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#Reason_InsufficientSupport">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#Reason"/>
+    <rdfs:label>Insufficient Support Period</rdfs:label>
+    <rdfs:comment>Security update support period is insufficient.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N919700b21eb84bac9321fc83e2bd3efa">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl#sp">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#hasReason">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdfs:range rdf:resource="http://curium-project.eu/cra#Reason"/>
+    <rdfs:label>has reason</rdfs:label>
+    <rdfs:comment>Explanation for a decision applied to a product (ban or grant).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0127ca6d0d05401a9224b903cec25053">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nb1008b5bf9d94cbfb084f9e1cd4d5133"/>
+    <rdf:rest rdf:nodeID="N9446a1190b2b4e0aa492141cb3ad558c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#DPRA">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdfs:label>DPRA Tool</rdfs:label>
+    <cra:expectedLifetimeYears rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</cra:expectedLifetimeYears>
+    <cra:supportPeriodYears rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</cra:supportPeriodYears>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_SecureDesign"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_TechnicalDocumentation"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_DataProtection"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_SoftwareUpdateMechanism"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_SecurityLogging"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_SBOMTransparency"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_CryptographicControls"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#ES_CommunicationSecurity"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#VU_VulnerabilityHandling"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#VU_SecurityUpdates"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#VU_IncidentReporting"/>
+    <cra:requiresRequirement rdf:resource="http://curium-project.eu/cra#VU_PostMarketMonitoring"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_SecureDesign"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_TechnicalDocumentation"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_DataProtection"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_SoftwareUpdateMechanism"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_SecurityLogging"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_SBOMTransparency"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_CryptographicControls"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#ES_CommunicationSecurity"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#VU_VulnerabilityHandling"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#VU_SecurityUpdates"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#VU_IncidentReporting"/>
+    <cra:satisfiesRequirement rdf:resource="http://curium-project.eu/cra#VU_PostMarketMonitoring"/>
+    <cra:hasSBOM rdf:resource="http://curium-project.eu/cra#DPRA_SBOM"/>
+    <cra:hasTechnicalDocumentation rdf:resource="http://curium-project.eu/cra#DPRA_TD"/>
+    <cra:hasVulnHandlingProcess rdf:resource="http://curium-project.eu/cra#DPRA_VHP"/>
+    <cra:hasIncidentReportingProcess rdf:resource="http://curium-project.eu/cra#DPRA_IRP"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#Distributor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Distributor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://curium-project.eu/cra#EconomicOperator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#ES_CryptographicControls">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#EssentialRequirement"/>
+    <cra:title>Cryptographic Controls</cra:title>
+    <cra:requirementType>ES</cra:requirementType>
+    <rdfs:comment>Sound crypto and key management.</rdfs:comment>
+    <cra:applicabilityStartDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2027-12-11</cra:applicabilityStartDate>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb1ea860fb34e4389b2ffec9f34487c74">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#decision"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="http://curium-project.eu/cra#DoC_Granted_Decision"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#Grant_DoC_Long_Rule">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>Grant_DoC_Long_Rule</rdfs:label>
+    <rdfs:comment>Lifetime ≥5 &amp; support ≥5 &amp; artefacts present → DoC + reason.</rdfs:comment>
+    <swrl:body rdf:nodeID="Nb82f94a40d684abc9da22d13519f1a27"/>
+    <swrl:head rdf:nodeID="N25c8eea1e4744f249cead7f5d2a54bb8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#disclosedOn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#Vulnerability"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:label>disclosed on</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#Ban_KnownExploited_Rule">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>Ban_KnownExploited_Rule</rdfs:label>
+    <rdfs:comment>Known exploited vulnerability → ban + reason.</rdfs:comment>
+    <swrl:body rdf:nodeID="Nd7923d727ac34c808294a9637c4fbe0b"/>
+    <swrl:head rdf:nodeID="Nb37b918c27974e598ac4e4f489d0e099"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6d5b4da958844fd6a0c2cdf40aa7cb2a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#hasSBOM"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="urn:swrl#s"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8ed7b558cc0f44228a117692600347a8">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#ES_DataProtection">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#EssentialRequirement"/>
+    <cra:title>Data Protection &amp; Integrity</cra:title>
+    <cra:requirementType>ES</cra:requirementType>
+    <rdfs:comment>Protect data at rest/in transit; ensure integrity.</rdfs:comment>
+    <cra:applicabilityStartDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2027-12-11</cra:applicabilityStartDate>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#Reason_MissingTechnicalDocumentation">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#Reason"/>
+    <rdfs:label>Missing Technical Documentation</rdfs:label>
+    <rdfs:comment>Missing CRA technical documentation.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N471a3dfa7c024c96b0d96ad0c8fc5745">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N65eeac14491748adb4002b780a51c549"/>
+    <rdf:rest rdf:nodeID="N104c82a89720435891ae4462b5fada5e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N68702e3fa9d84f569676e11facfa893c">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nbf151494845742828e60e42e70e7f744"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#ES_SBOMTransparency">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#EssentialRequirement"/>
+    <cra:title>SBOM &amp; Transparency</cra:title>
+    <cra:requirementType>ES</cra:requirementType>
+    <rdfs:comment>Provide SBOM and security information.</rdfs:comment>
+    <cra:applicabilityStartDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2027-12-11</cra:applicabilityStartDate>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbd608c41aa084508b43d390cb76addf2">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#supportPeriodYears"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="urn:swrl#sp"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf5efda9c6d164087bc341a4c9843a9af">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N059dd6240ff2462d89c833b8c83b72a4"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2265ca1894fe46538ebe5ad755c813b1">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nf0f4e1ce1b0c456bbbd7ba92bf744177"/>
+    <rdf:rest rdf:nodeID="Nd96445bd1d77449c81fdd2f12c9b9047"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6611ba552513458eb51a5383dc573d0e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#expectedLifetimeYears"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="urn:swrl#ly"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#hasSecurityUpdate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdfs:range rdf:resource="http://curium-project.eu/cra#SecurityUpdate"/>
+    <rdfs:label>has security update</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#Ban_InsufficientSupport_Short_Rule">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>Ban_InsufficientSupport_Short_Rule</rdfs:label>
+    <rdfs:comment>Lifetime &lt;5 &amp; support &lt; lifetime → ban + reason.</rdfs:comment>
+    <swrl:body rdf:nodeID="N471a3dfa7c024c96b0d96ad0c8fc5745"/>
+    <swrl:head rdf:nodeID="Nbc49994504dc4e8190bfaa9ae15b108d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N02a88962f48e42ed85c12bffceb36e86">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#hasReason"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="http://curium-project.eu/cra#Reason_MissingTechnicalDocumentation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#Reason_Compliant">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#Reason"/>
+    <rdfs:label>Compliant</rdfs:label>
+    <rdfs:comment>All CRA essential and vulnerability requirements satisfied.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8b16e08ea0fe47c59df523aa9295b1dc">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nbd608c41aa084508b43d390cb76addf2"/>
+    <rdf:rest rdf:nodeID="N6475ccd83ce04142b0f424cea9f7a2f0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N588ab0ebeca04827b72d035048a1d53d">
+    <rdf:first rdf:nodeID="N5dd791d2e01a4c98bd8241586d8053ab"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl#ly">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#VU_SecurityUpdates">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#VulnerabilityRequirement"/>
+    <cra:title>Security Updates Support</cra:title>
+    <cra:requirementType>VU</cra:requirementType>
+    <rdfs:comment>Provide updates for ≥5 years or lifetime if shorter.</rdfs:comment>
+    <cra:applicabilityStartDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2027-12-11</cra:applicabilityStartDate>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N890c9b2447b6445ca495fee25017f7ce">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#decision"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="http://curium-project.eu/cra#BannedFromMarket_Decision"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#ES_SecureDesign">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#EssentialRequirement"/>
+    <cra:title>Secure by Design</cra:title>
+    <cra:requirementType>ES</cra:requirementType>
+    <rdfs:comment>Risk-based security by design/default.</rdfs:comment>
+    <cra:applicabilityStartDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2027-12-11</cra:applicabilityStartDate>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd5206669fce84bd7bdcae120c828c017">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:resource="urn:swrl#sp"/>
+    <rdf:rest rdf:nodeID="N763b56f21816404e95bad1576d2305df"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#BannedFromMarket_Decision">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#Decision"/>
+    <rdfs:label>Banned From Market</rdfs:label>
+    <cra:decisionReason>One or more CRA conditions not met (missing SBOM/TechDoc, exploited vulnerability, or insufficient support).</cra:decisionReason>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N82ee73c062c441c7b5863b358447015e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:arguments rdf:nodeID="Ne91f8773f26f4fadb8f81f0dd81e39ab"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#lessThan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#decision">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdfs:range rdf:resource="http://curium-project.eu/cra#Decision"/>
+    <rdfs:label>decision</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#Ban_Missing_SBOM_Rule">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>Ban_Missing_SBOM_Rule</rdfs:label>
+    <rdfs:comment>Missing SBOM → ban + reason.</rdfs:comment>
+    <swrl:body rdf:nodeID="N2ac21d7c1ae147c8af551a55780ef9af"/>
+    <swrl:head rdf:nodeID="N0127ca6d0d05401a9224b903cec25053"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#hasIncidentReportingProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdfs:range rdf:resource="http://curium-project.eu/cra#IncidentReportingProcess"/>
+    <rdfs:label>has incident reporting process</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6c0047c949ab4807b2947a057ff5e033">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nd68a61634ed14bfdb03206732a893c8b"/>
+    <rdf:rest rdf:nodeID="Nd84781b93ff840b0a3eb69a81436a855"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf0f4e1ce1b0c456bbbd7ba92bf744177">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#supportPeriodYears"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="urn:swrl#sp"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1e6220713a0f433e9c5e2361f2ca5981">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#hasVulnHandlingProcess"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="urn:swrl#vhp"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc41dfcc6ad5e4e16a1b81e32be905c05">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:resource="urn:swrl#sp"/>
+    <rdf:rest rdf:nodeID="N20f54504251e460cac3fb0b9f611e244"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#coverageStrength">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#HarmonisedStandard"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>coverage strength (exact|partial|none)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#Ban_Missing_TechDoc_Rule">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>Ban_Missing_TechDoc_Rule</rdfs:label>
+    <rdfs:comment>Missing TechDoc → ban + reason.</rdfs:comment>
+    <swrl:body rdf:nodeID="N68702e3fa9d84f569676e11facfa893c"/>
+    <swrl:head rdf:nodeID="N4de828e954074068998918f7a0510b98"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na9de94cd3af14d50b1f513eeb35d5966">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N6611ba552513458eb51a5383dc573d0e"/>
+    <rdf:rest rdf:nodeID="N2265ca1894fe46538ebe5ad755c813b1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N33b55f08526343bcaf671993321c0073">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N85d7c75dc42c407a8c6a17a2a0c99700"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7803f3cd32c44c739c15b1effd434266">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#hasReason"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="http://curium-project.eu/cra#Reason_ExploitedVulnerability"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5dd791d2e01a4c98bd8241586d8053ab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://curium-project.eu/cra#hasSBOM"/>
+    <owl:someValuesFrom rdf:resource="http://curium-project.eu/cra#SBOM"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne90de1761f3544b68748d9955f29cf58">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nc3cc0ce0bae74c9c96c04b15e60bce2c"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndb5f5f6a268049dea178afcdf36b6895">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:resource="urn:swrl#sp"/>
+    <rdf:rest rdf:nodeID="N69d1da1d86f543978d7d13e60b186219"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#EconomicOperator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Economic Operator</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb37b918c27974e598ac4e4f489d0e099">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N0f4452de39e44a71af74c99a2b4bd344"/>
+    <rdf:rest rdf:nodeID="Nd956caf51ed14e68a0c567595e418235"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#ES_SecurityLogging">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#EssentialRequirement"/>
+    <cra:title>Security Logging &amp; Audit</cra:title>
+    <cra:requirementType>ES</cra:requirementType>
+    <rdfs:comment>Log security-relevant events.</rdfs:comment>
+    <cra:applicabilityStartDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2027-12-11</cra:applicabilityStartDate>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#expectedLifetimeYears">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label>expected lifetime (years)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neef3054287ff41bbac27694115eda23d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://curium-project.eu/cra#hasTechnicalDocumentation"/>
+    <owl:someValuesFrom rdf:resource="http://curium-project.eu/cra#TechnicalDocumentation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N692b60aec672410dbd5c7ea3ab1d6672">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://curium-project.eu/cra#ProductMissingSBOM"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4de828e954074068998918f7a0510b98">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nd947483e04f34594a3eddba32efe73f3"/>
+    <rdf:rest rdf:nodeID="Nf8a408ecca5f4c7daa2281552c911035"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#VU_IncidentReporting">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#VulnerabilityRequirement"/>
+    <cra:title>Security Incident Reporting</cra:title>
+    <cra:requirementType>VU</cra:requirementType>
+    <rdfs:comment>Timely reporting processes.</rdfs:comment>
+    <cra:applicabilityStartDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-11</cra:applicabilityStartDate>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N21eb14583ed141dfafff20e60e66ff18">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N881b476f3628454087fa3672e90c8440"/>
+    <rdf:rest rdf:nodeID="N020172fed46649efb4fc8960828f01bd"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#CAC_SBOM">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#SBOM"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6475ccd83ce04142b0f424cea9f7a2f0">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N82ee73c062c441c7b5863b358447015e"/>
+    <rdf:rest rdf:nodeID="N65afedaf065b40e8b7b1ba7811ef43c7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#DeclarationOfConformity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Declaration of Conformity</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#conformsToStandard">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdfs:range rdf:resource="http://curium-project.eu/cra#HarmonisedStandard"/>
+    <rdfs:label>conforms to standard</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#satisfiesRequirement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdfs:range rdf:resource="http://curium-project.eu/cra#CRARequirement"/>
+    <rdfs:label>satisfies requirement</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#supportPeriodYears">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label>security update support period (years)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1275274565fa4bcb9f5b00cd755fb42a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#decision"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="http://curium-project.eu/cra#BannedFromMarket_Decision"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N70234bf58aff450fa897e189a2ab382a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:resource="urn:swrl#ly"/>
+    <rdf:rest rdf:nodeID="Ne10d6583b289407ca90710f9fc1cb040"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#ES_SoftwareUpdateMechanism">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#EssentialRequirement"/>
+    <cra:title>Secure Software Update Mechanism</cra:title>
+    <cra:requirementType>ES</cra:requirementType>
+    <rdfs:comment>Authenticated, integrity-protected updates.</rdfs:comment>
+    <cra:applicabilityStartDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2027-12-11</cra:applicabilityStartDate>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf875257192aa4962bbd69a45072ca4b3">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbc49994504dc4e8190bfaa9ae15b108d">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N1275274565fa4bcb9f5b00cd755fb42a"/>
+    <rdf:rest rdf:nodeID="N29be3cec27f84822bc4fa596e6583d7a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#PSTV_VHP">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#VulnerabilityHandlingProcess"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne0530e1cbabf447faa5a8bef95d77491">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#hasVulnHandlingProcess"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="urn:swrl#vhp"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N015fecb1cf3844ffb70d28c932e97493">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N54169a05316842b98a59b248cc1d907d"/>
+    <rdf:rest rdf:nodeID="N1f6d5c7ed97f49f984188fb148a45155"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1f6d5c7ed97f49f984188fb148a45155">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N1a41ee4a18964367aad5635bda6effc8"/>
+    <rdf:rest rdf:nodeID="N21eb14583ed141dfafff20e60e66ff18"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#HarmonisedStandard">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Harmonised Standard</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#Evidence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Evidence Artefact</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N114fc5f0c50b479bb78319b6db0a348f">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#expectedLifetimeYears"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="urn:swrl#ly"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#SBOM">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Software Bill of Materials</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N20a92ece668f4074bcbd80f077ec37a0">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:resource="urn:swrl#ly"/>
+    <rdf:rest rdf:nodeID="N875ad5b89c1945c3ad0efb3127d45475"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#CyReA_VHP">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#VulnerabilityHandlingProcess"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N25c8eea1e4744f249cead7f5d2a54bb8">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nb1ea860fb34e4389b2ffec9f34487c74"/>
+    <rdf:rest rdf:nodeID="Na612c847d5e941f7b77056f9e45b94e4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#ProductMissingTechDoc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>ProductMissingTechDoc</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="Ndcccac3af00e4713b8c61956a863ae77"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#VU_VulnerabilityHandling">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#VulnerabilityRequirement"/>
+    <cra:title>Vulnerability Handling &amp; Coordinated Disclosure</cra:title>
+    <cra:requirementType>VU</cra:requirementType>
+    <rdfs:comment>Documented intake/triage/remediation.</rdfs:comment>
+    <cra:applicabilityStartDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-11</cra:applicabilityStartDate>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#hasSBOM">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdfs:range rdf:resource="http://curium-project.eu/cra#SBOM"/>
+    <rdfs:label>has SBOM</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#hasKnownExploit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#Vulnerability"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:label>known exploited</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd96445bd1d77449c81fdd2f12c9b9047">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Na6f0ea4059d44cf7bc74d942b8f80de4"/>
+    <rdf:rest rdf:nodeID="N33b55f08526343bcaf671993321c0073"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne10d6583b289407ca90710f9fc1cb040">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9405ef3478d246eb878c3072e54afc76">
+    <rdf:first rdf:resource="http://curium-project.eu/cra#Vulnerability"/>
+    <rdf:rest rdf:nodeID="Nc5396c8ee8024526b78b0d872a87c634"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#hasEvidence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdfs:range rdf:resource="http://curium-project.eu/cra#Evidence"/>
+    <rdfs:label>has evidence</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd5ddb3682f00478faae88c6f697a396e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#hasKnownExploit"/>
+    <swrl:argument1 rdf:resource="urn:swrl#v"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb3d15770ad464972adaedf0658efcaad">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nd5ddb3682f00478faae88c6f697a396e"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb1008b5bf9d94cbfb084f9e1cd4d5133">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#decision"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="http://curium-project.eu/cra#BannedFromMarket_Decision"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9446a1190b2b4e0aa492141cb3ad558c">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nc10b886c130d446da67060ae208df437"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N85d7c75dc42c407a8c6a17a2a0c99700">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:arguments rdf:nodeID="Nc41dfcc6ad5e4e16a1b81e32be905c05"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#lessThan"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N482352fbbeb34a5489746569631022d3">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nb56988bd2bd94a5287161a7f06631486"/>
+    <rdf:rest rdf:nodeID="Nbac181f325394867933d6cf82a364618"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd68a61634ed14bfdb03206732a893c8b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#hasTechnicalDocumentation"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="urn:swrl#d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#Reason_MissingSBOM">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#Reason"/>
+    <rdfs:label>Missing SBOM</rdfs:label>
+    <rdfs:comment>Missing SBOM – violates transparency requirement.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N125b9e9ead9f4740a396c9aaad01df7d">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:resource="urn:swrl#ly"/>
+    <rdf:rest rdf:nodeID="Nb5a1115e132b4ba586598c0e973ab7cc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#Vulnerability">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Vulnerability</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#ES_CommunicationSecurity">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#EssentialRequirement"/>
+    <cra:title>Communication &amp; Interface Security</cra:title>
+    <cra:requirementType>ES</cra:requirementType>
+    <rdfs:comment>Protect channels/interfaces.</rdfs:comment>
+    <cra:applicabilityStartDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2027-12-11</cra:applicabilityStartDate>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl#irp">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#TechnicalDocumentation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Technical Documentation</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2ac21d7c1ae147c8af551a55780ef9af">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N692b60aec672410dbd5c7ea3ab1d6672"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbca085d4d420499d9c96683851a1324d">
+    <rdf:first rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdf:rest rdf:nodeID="Na405b983c240427fb4cf794d624c70e7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#EssentialRequirement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Essential (Base) Requirement</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://curium-project.eu/cra#CRARequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N69d1da1d86f543978d7d13e60b186219">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:resource="urn:swrl#ly"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4155c1ac1ea144a1bbcf722bed58b81f">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Ncc5dff6eb03045b3ba9d91bc15e15dd2"/>
+    <rdf:rest rdf:nodeID="Nb3d15770ad464972adaedf0658efcaad"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbfe39b89e9f3427ab88d68aca6886c0f">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#hasReason"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="http://curium-project.eu/cra#Reason_InsufficientSupport"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N65afedaf065b40e8b7b1ba7811ef43c7">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N9d08ae299a3c4c868ddada64d1aa8ad7"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#requiresRequirement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdfs:range rdf:resource="http://curium-project.eu/cra#CRARequirement"/>
+    <rdfs:label>requires requirement</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N23a5b754a848468db91929a6838f88e7">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N79e60ed06b7c45b0b70083083d85bbc7"/>
+    <rdf:rest rdf:nodeID="N2acef5de6d374cd3a0db87543f790b81"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd7923d727ac34c808294a9637c4fbe0b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N28372379e3034209bda23b23b8f96f6b"/>
+    <rdf:rest rdf:nodeID="N4155c1ac1ea144a1bbcf722bed58b81f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6fd61351ea1a4df9b7fea6e074f48d8e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#expectedLifetimeYears"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="urn:swrl#ly"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#CyReA_TD">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#TechnicalDocumentation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc5396c8ee8024526b78b0d872a87c634">
+    <rdf:first rdf:nodeID="N98df147f2cca478f931b614580683bce"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#Ban_InsufficientSupport_Long_Rule">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>Ban_InsufficientSupport_Long_Rule</rdfs:label>
+    <rdfs:comment>Lifetime ≥5 &amp; support &lt;5 → ban + reason.</rdfs:comment>
+    <swrl:body rdf:nodeID="N0592180304914a13a5f2ffb8eeaf1a58"/>
+    <swrl:head rdf:nodeID="Nb7aefd5036bc478f84b6b5d049669c25"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd947483e04f34594a3eddba32efe73f3">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#decision"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="http://curium-project.eu/cra#BannedFromMarket_Decision"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd547a382bcba47ae84899e18fcf2cf14">
+    <rdf:first rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdf:rest rdf:nodeID="Neab057a58d3e44f99a833e6670b354ab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#ExploitedVulnProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Product with Known Exploited Vulnerability</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="N56a70cf0deb94553ade7fa6e69009eb7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#STD_TLS">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#HarmonisedStandard"/>
+    <rdfs:label>TLS Communications Security Standard (placeholder)</rdfs:label>
+    <cra:coverageStrength>exact</cra:coverageStrength>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N875ad5b89c1945c3ad0efb3127d45475">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N79e60ed06b7c45b0b70083083d85bbc7">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#expectedLifetimeYears"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="urn:swrl#ly"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N763b56f21816404e95bad1576d2305df">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:resource="urn:swrl#ly"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc3cc0ce0bae74c9c96c04b15e60bce2c">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#hasIncidentReportingProcess"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="urn:swrl#irp"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N059dd6240ff2462d89c833b8c83b72a4">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#hasIncidentReportingProcess"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="urn:swrl#irp"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#issuedDeclaration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#EconomicOperator"/>
+    <rdfs:range rdf:resource="http://curium-project.eu/cra#DeclarationOfConformity"/>
+    <rdfs:label>issued declaration of conformity for</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#ProductMissingSBOM">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>ProductMissingSBOM</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="N1c08e91c18ce403c86d2e74c67dad7ed"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label>OntoCRA Holistic v3 (ES/VU, SWRL, explainability)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N651170c9bedf48aaaf2d0c2915ef3f10">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N6d5b4da958844fd6a0c2cdf40aa7cb2a"/>
+    <rdf:rest rdf:nodeID="N6c0047c949ab4807b2947a057ff5e033"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#BannedFromMarket">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Banned From Market (Class)</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://curium-project.eu/cra#Decision"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N67bd16e5f4194ef4a9e01a51eedc1092">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:resource="urn:swrl#sp"/>
+    <rdf:rest rdf:nodeID="N0ad0da3eb6bc45d88574b110436098ee"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0592180304914a13a5f2ffb8eeaf1a58">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nf875257192aa4962bbd69a45072ca4b3"/>
+    <rdf:rest rdf:nodeID="Na9de94cd3af14d50b1f513eeb35d5966"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N274d227853174178bfb4f77bf44845cf">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#decision"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="http://curium-project.eu/cra#DoC_Granted_Decision"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0f4452de39e44a71af74c99a2b4bd344">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#decision"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="http://curium-project.eu/cra#BannedFromMarket_Decision"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc233a16c12dd40e0aa0b6e812ecced84">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N274d227853174178bfb4f77bf44845cf"/>
+    <rdf:rest rdf:nodeID="N78102bc909de4c6f8552f134f440c1ae"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#DPRA_IRP">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#IncidentReportingProcess"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#VulnerabilityHandlingProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Vulnerability Handling Process</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N06cbf24e4f8c4deb9f83b2b92573cefe">
+    <rdf:first rdf:nodeID="N94cd35f9f6af4546bdf5ef8ef5aea017"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#ES_TechnicalDocumentation">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#EssentialRequirement"/>
+    <cra:title>Technical Documentation</cra:title>
+    <cra:requirementType>ES</cra:requirementType>
+    <rdfs:comment>Provide CRA technical documentation.</rdfs:comment>
+    <cra:applicabilityStartDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2027-12-11</cra:applicabilityStartDate>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd956caf51ed14e68a0c567595e418235">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N7803f3cd32c44c739c15b1effd434266"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#CRARequirement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>CRA Requirement</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndbc9b1b6b3d24df3aa75a8128ac570c8">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Ne1cc8c5a585b40ee8f6ca59a0ac21dfc"/>
+    <rdf:rest rdf:nodeID="N015fecb1cf3844ffb70d28c932e97493"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#requirementType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#CRARequirement"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>Requirement category: ES or VU</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na6f0ea4059d44cf7bc74d942b8f80de4">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:arguments rdf:nodeID="N20a92ece668f4074bcbd80f077ec37a0"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThanOrEqual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#PostMarketProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Post-Market Process</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N69b1018480d44ee796ba412fc1a49bde">
+    <owl:intersectionOf rdf:nodeID="N13425a5395504678810b137cb07f8a91"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N65eeac14491748adb4002b780a51c549">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#IncidentReportingProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Incident Reporting Process</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N24dc30c6318240ef9333c317ce57f9e9">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nbfe39b89e9f3427ab88d68aca6886c0f"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne91f8773f26f4fadb8f81f0dd81e39ab">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:resource="urn:swrl#ly"/>
+    <rdf:rest rdf:nodeID="N8ed7b558cc0f44228a117692600347a8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#DPMA_VHP">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#VulnerabilityHandlingProcess"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbac181f325394867933d6cf82a364618">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N6fd61351ea1a4df9b7fea6e074f48d8e"/>
+    <rdf:rest rdf:nodeID="Ndbc9b1b6b3d24df3aa75a8128ac570c8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd84781b93ff840b0a3eb69a81436a855">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Ne0530e1cbabf447faa5a8bef95d77491"/>
+    <rdf:rest rdf:nodeID="Ne90de1761f3544b68748d9955f29cf58"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na612c847d5e941f7b77056f9e45b94e4">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N7b1e6fa6903c437d96512d01c5bf1677"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#TechnicalDocumentationPresent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>TechnicalDocumentationPresent</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="N6c90df89d1b44909a07542a3deb2aa0a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl#vhp">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N56a70cf0deb94553ade7fa6e69009eb7">
+    <owl:intersectionOf rdf:nodeID="Nd547a382bcba47ae84899e18fcf2cf14"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N28372379e3034209bda23b23b8f96f6b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#VU_PostMarketMonitoring">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#VulnerabilityRequirement"/>
+    <cra:title>Post-Market Monitoring</cra:title>
+    <cra:requirementType>VU</cra:requirementType>
+    <rdfs:comment>Monitor advisories/vulns; act.</rdfs:comment>
+    <cra:applicabilityStartDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2027-12-11</cra:applicabilityStartDate>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#Reason">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Decision Reason</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3acf083ff13d430b84bd7b22626ae23b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N5b54716a4a33477da30d1383b689c5c1"/>
+    <rdf:rest rdf:nodeID="N651170c9bedf48aaaf2d0c2915ef3f10"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#Importer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Importer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://curium-project.eu/cra#EconomicOperator"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndcccac3af00e4713b8c61956a863ae77">
+    <owl:intersectionOf rdf:nodeID="Nbca085d4d420499d9c96683851a1324d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N94cd35f9f6af4546bdf5ef8ef5aea017">
+    <owl:complementOf rdf:nodeID="N5dd791d2e01a4c98bd8241586d8053ab"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N39bbfc6710db415b8c7a78968e95879a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N1e6220713a0f433e9c5e2361f2ca5981"/>
+    <rdf:rest rdf:nodeID="Nf5efda9c6d164087bc341a4c9843a9af"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#DoC_Granted_Decision">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#Decision"/>
+    <rdfs:label>Declaration of Conformity Granted</rdfs:label>
+    <cra:decisionReason>All required artefacts present, support period sufficient, no exploited vulnerabilities.</cra:decisionReason>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#DoC_Granted">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>DoC Granted (Class)</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://curium-project.eu/cra#Decision"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N719430c918d64f2481825dd296e0afcf">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#hasReason"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="http://curium-project.eu/cra#Reason_InsufficientSupport"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#patchedOn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#SecurityUpdate"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:label>patch released on</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#Incident">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Security Incident</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N020172fed46649efb4fc8960828f01bd">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nffab94652fcf4b028fa12eee918d80bd"/>
+    <rdf:rest rdf:nodeID="N39bbfc6710db415b8c7a78968e95879a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb82f94a40d684abc9da22d13519f1a27">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N919700b21eb84bac9321fc83e2bd3efa"/>
+    <rdf:rest rdf:nodeID="N23a5b754a848468db91929a6838f88e7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbc3d81567c4d44b5885d84804b4e0248">
+    <rdf:first rdf:nodeID="Neef3054287ff41bbac27694115eda23d"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N98df147f2cca478f931b614580683bce">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://curium-project.eu/cra#hasKnownExploit"/>
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na92f27d453d74db68a7140d700a33be0">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nb9e0d5bf957b4c9f8bdeec4d4221e0fb"/>
+    <rdf:rest rdf:nodeID="N3acf083ff13d430b84bd7b22626ae23b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na661296f293145dba31dd57b011a4129">
+    <owl:intersectionOf rdf:nodeID="N9405ef3478d246eb878c3072e54afc76"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncefc527c184b4be1bd0511e331fe4ba5">
+    <owl:complementOf rdf:nodeID="Neef3054287ff41bbac27694115eda23d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N13425a5395504678810b137cb07f8a91">
+    <rdf:first rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdf:rest rdf:nodeID="N588ab0ebeca04827b72d035048a1d53d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbf151494845742828e60e42e70e7f744">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://curium-project.eu/cra#ProductMissingTechDoc"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl#p">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#Reason_ExploitedVulnerability">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#Reason"/>
+    <rdfs:label>Known Exploited Vulnerability</rdfs:label>
+    <rdfs:comment>Product has a known exploited vulnerability.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na405b983c240427fb4cf794d624c70e7">
+    <rdf:first rdf:nodeID="Ncefc527c184b4be1bd0511e331fe4ba5"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne1cc8c5a585b40ee8f6ca59a0ac21dfc">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:arguments rdf:nodeID="N70234bf58aff450fa897e189a2ab382a"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#lessThan"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7b1e6fa6903c437d96512d01c5bf1677">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://curium-project.eu/cra#hasReason"/>
+    <swrl:argument1 rdf:resource="urn:swrl#p"/>
+    <swrl:argument2 rdf:resource="http://curium-project.eu/cra#Reason_Compliant"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl#v">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#decisionReason">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#Decision"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>decision reason</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#PSTV_TD">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#TechnicalDocumentation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N303c14ae349245b1b128535bd18e2936">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://curium-project.eu/cra#hasVulnerability"/>
+    <owl:someValuesFrom rdf:nodeID="Na661296f293145dba31dd57b011a4129"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#Manufacturer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Manufacturer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://curium-project.eu/cra#EconomicOperator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#Decision">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Decision</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc0ae2bd4937e4dceb3afc7a47c2234fc">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:arguments rdf:nodeID="N125b9e9ead9f4740a396c9aaad01df7d"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThanOrEqual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#hasVulnerability">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#ProductWithDigitalElements"/>
+    <rdfs:range rdf:resource="http://curium-project.eu/cra#Vulnerability"/>
+    <rdfs:label>has vulnerability</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1a41ee4a18964367aad5635bda6effc8">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:arguments rdf:nodeID="Ndb5f5f6a268049dea178afcdf36b6895"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThanOrEqual"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6c90df89d1b44909a07542a3deb2aa0a">
+    <owl:intersectionOf rdf:nodeID="Ne8725a5002904ad29fb28e67ff5b60ee"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#applicabilityStartDate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://curium-project.eu/cra#CRARequirement"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:label>applicability start date</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2acef5de6d374cd3a0db87543f790b81">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nc0ae2bd4937e4dceb3afc7a47c2234fc"/>
+    <rdf:rest rdf:nodeID="Na92f27d453d74db68a7140d700a33be0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb7aefd5036bc478f84b6b5d049669c25">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N890c9b2447b6445ca495fee25017f7ce"/>
+    <rdf:rest rdf:nodeID="N24dc30c6318240ef9333c317ce57f9e9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1c08e91c18ce403c86d2e74c67dad7ed">
+    <owl:intersectionOf rdf:nodeID="N54808f953be84b878d94f1b3ca97f0f2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#ProductWithDigitalElements">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Product with Digital Elements</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#CyReA_IRP">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#IncidentReportingProcess"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#DPMA_SBOM">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#SBOM"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl#s">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5b54716a4a33477da30d1383b689c5c1">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:arguments rdf:nodeID="N67bd16e5f4194ef4a9e01a51eedc1092"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThanOrEqual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#SecurityUpdate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Security Update</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#DPRA_TD">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#TechnicalDocumentation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl#d">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#DPRA_VHP">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#VulnerabilityHandlingProcess"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://curium-project.eu/cra#PSTV_IRP">
+    <rdf:type rdf:resource="http://curium-project.eu/cra#IncidentReportingProcess"/>
+  </rdf:Description>
+</rdf:RDF>
