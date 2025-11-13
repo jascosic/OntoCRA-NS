@@ -1,0 +1,44 @@
+Example Technical Documentation (CRA Annex V – Basic AL)
+
+Product: CyReA – Cyber Resilience Assessment v3.1
+Manufacturer: NLG 
+Assurance Level: Substantial
+Date: May 2025
+Version: 3.1
+
+1. Product Description
+CyReA is an automation control platform used for industrial IoT systems. It includes a hardened Linux-based firmware and cloud-based monitoring.
+
+2. Security by Design
+CyReA follows secure design principles according to EN 303 645 and CRA Annex I.
+Security requirements were embedded at design time, including secure boot, memory protection, threat modeling, and boundary hardening.
+
+3. SBOM
+A full Software Bill of Materials (SBOM) is provided in SPDX format (spdx_cyrea_v31.xml). The SBOM is generated automatically with every release.
+
+4. Technical Documentation
+All architectural, functional, cryptographic, and update mechanisms are fully documented.
+Documentation aligns with CRA Annex V.
+
+5. Vulnerability Handling Process
+The manufacturer operates a coordinated vulnerability disclosure (CVD) program and responds within 72 hours.
+A dedicated VHP team triages vulnerabilities and publishes advisories.
+
+6. Secure Update Mechanism
+CyReA supports signed OTA updates, rollback protection, and integrity verification.
+Updates can be applied automatically or manually.
+
+7. Risk Assessment
+A lifecycle-based cybersecurity risk assessment was carried out in accordance with ISO 21434 and ETSI EN 303 645.
+
+8. Incident Reporting
+The product supports incident reporting mechanisms with notification < 24h after detection.
+
+9. Support Period
+Manufacturer guarantees 5 years of security updates from product release.
+
+10. Known Vulnerabilities
+None known or currently exploited.
+
+Conclusion:
+This product fulfils all essential cybersecurity requirements as required by the European Cyber Resilience Act (CRA).

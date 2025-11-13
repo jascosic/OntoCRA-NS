@@ -1,0 +1,40 @@
+Example Technical Documentation (CRA Annex V – Basic AL)
+
+Product: DPRA – Digital Product Risk Assessment v4.0
+Manufacturer: NLG 
+Assurance Level: Substantial
+Date: June 2025
+Version: 4.0
+
+1. Product Description
+PSTV is a telematics module for fleet vehicles integrating GPS, LTE, CAN-Bus, and cloud connectivity.
+
+2. Security by Design
+Full secure design lifecycle applied (secure boot, secure storage, code review, fuzzing).
+
+3. SBOM
+SBOM included (CycloneDX v1.5).
+
+4. Technical Documentation
+Full set of documentation provided.
+
+5. Vulnerability Handling Process
+ISO 30111-compliant VHP process implemented.
+
+6. Secure Update Mechanism
+Firmware updates signed, encrypted, validated with rollback protection.
+
+7. Risk Assessment
+Comprehensive risk assessment aligned with ISO/SAE 21434.
+
+8. Incident Reporting
+Incident reporting mechanism ensures notification < 24h.
+
+9. Support Period
+Security support for minimum 5 years.
+
+10. Known Vulnerabilities
+None.
+
+Conclusion:
+PSTV meets all requirements for Declaration of Conformity under the CRA.

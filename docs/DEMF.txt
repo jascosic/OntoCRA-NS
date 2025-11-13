@@ -1,0 +1,40 @@
+Example Technical Documentation (CRA Annex V – Basic AL)
+
+Product: DEMF – Digital Evidence Management Framework v2.5
+Manufacturer: Cyber-security, d.o.o.
+Assurance Level: Basic
+Date: May 2025
+Version: 2.5
+
+1. Product Description
+DEMF is an embedded firmware used in distributed energy meters.
+
+2. Security by Design
+Secure design was not performed for early modules. Improper threat modeling and no secure boot.
+
+3. SBOM
+SBOM provided.
+
+4. Technical Documentation
+Documentation partially complete.
+
+5. Vulnerability Handling Process
+VHP exists and follows ENISA good practice guideline.
+
+6. Secure Update Mechanism
+OTA updates implemented; signatures supported.
+
+7. Risk Assessment
+Product has a partial risk assessment.
+
+8. Incident Reporting
+Incident reporting < 24h.
+
+9. Support Period
+Support for 5 years.
+
+10. Known Vulnerabilities
+None known.
+
+Conclusion:
+DEMF lacks complete security-by-design implementation. CRA compliance unclear.

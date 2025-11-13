@@ -1,0 +1,40 @@
+Example Technical Documentation (CRA Annex V – Basic AL)
+
+Product: DPMA – Digital Product Maturity Assessment v1.4
+Manufacturer: Appiro Plus 
+Assurance Level: Basic
+Date: March 2025
+Version: 1.4
+
+1. Product Description
+DPMA collects environmental data and forwards aggregated analytics.
+
+2. Security by Design
+Secure-by-design process implemented.
+
+3. SBOM
+SBOM provided in SPDX format.
+
+4. Technical Documentation
+Technical documentation complete.
+
+5. Vulnerability Handling Process
+Formal VHP in place. Response time: <72h.
+
+6. Secure Update Mechanism
+No secure update mechanism. Only manual USB-based updates without signature validation.
+
+7. Risk Assessment
+Basic risk assessment performed.
+
+8. Incident Reporting
+Reporting mechanism documented. Notification < 24h.
+
+9. Support Period
+Security updates supported for 5 years.
+
+10. Known Vulnerabilities
+None publicly known.
+
+Conclusion:
+DPMA does not comply with CRA requirements due to missing secure update mechanisms.

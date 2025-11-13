@@ -1,0 +1,41 @@
+Example Technical Documentation (CRA Annex V – Basic AL)
+
+Product: CAC – Conformity Assessment and Compliance v2.0
+Manufacturer: Cyber-security, d.o.o.
+Assurance Level: Basic
+Date: April 2025
+Version: 2.0
+
+1. Product Description
+CAC is a smart building access controller with remote administration.
+
+2. Security by Design
+The system implements partial secure design. Major threat modeling not conducted for legacy components.
+
+3. SBOM
+SBOM is provided in CycloneDX format (bom_cac_20.json).
+
+4. Technical Documentation
+Documentation is included but limited for legacy modules.
+
+5. Vulnerability Handling Process
+Manufacturer maintains a vulnerability inbox but has no formal triage SLA.
+
+6. Secure Update Mechanism
+Remote update mechanism exists, but updates are not signed.
+
+7. Risk Assessment
+Risk assessment was performed superficially.
+
+8. Incident Reporting
+Incident notification may be delayed up to 72 hours depending on staffing.
+
+9. Support Period
+Security updates guaranteed for 2 years after market placement.
+
+10. Known Vulnerabilities
+CVE-2024-31572 (remote code execution) is actively exploited in the wild.
+CVE-2024-19882 (authentication bypass) under active exploitation.
+
+Conclusion:
+This product currently contains known exploited vulnerabilities and does not meet CRA Annex I requirements.
