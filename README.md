@@ -1,255 +1,160 @@
-OntoCRA-NS
-A Neuro-Symbolic Framework for Explainable and Auditable Cybersecurity Compliance Aligned with EU CRA / NIS2 / AI Act Requirements
+# OntoCRA-NS
 
-🚀 Overview
+**A Neuro-Symbolic Framework for Explainable and Auditable Cybersecurity Compliance aligned with EU CRA / NIS2 / AI Act requirements.**
 
-OntoCRA-NS is a neuro-symbolic compliance-assessment framework that integrates:
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+<!-- After your first Zenodo release, replace the line below with the real badge:
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+[![DOI](https://img.shields.io/badge/DOI-pending-lightgrey.svg)](#citation)
 
-Symbolic reasoning (OWL2 ontology + SWRL rules + Pellet)
+> **Status: research proof-of-concept.** OntoCRA-NS demonstrates how regulatory-compliance
+> decisions for Products with Digital Elements (PDE) can be made *explainable* and *auditable*
+> by combining a formal OWL/SWRL ontology with an evidence-extraction front end. It is intended
+> as a reference implementation and a basis for discussion, not as a certified compliance tool.
 
-Neural evidence extraction (LLM-based or lightweight NLP)
+---
 
-CRA/NIS2/AI Act regulatory semantics
+## Overview
 
-The framework provides explainable, auditable, and legally interpretable cybersecurity-compliance decisions for Products with Digital Elements (PDE) defined in the EU Cyber Resilience Act (CRA).
+OntoCRA-NS turns a product's technical documentation into a transparent, rule-based compliance
+decision. It couples two layers:
 
-It supports automated compliance evaluation using:
+- **Symbolic layer** — an OWL 2 ontology of CRA concepts with **7 SWRL rules**, evaluated by the
+  Pellet reasoner (via OWLready2), producing either a `DoC_Granted_Decision` or a
+  `BannedFromMarket_Decision` together with explicit `Reason` individuals.
+- **Evidence-extraction layer** — converts free-text technical documentation into ontology
+  individuals. In this proof-of-concept the extractor is a **lightweight keyword matcher**; the
+  architecture is designed so it can be replaced by a small LLM or a trained NER model
+  (hence "neuro-symbolic"). See [Current limitations](#current-limitations) for what this means today.
 
-✔ Technical documentation
-✔ SBOMs
-✔ Vulnerability reports
-✔ Post-market obligations
-✔ Secure development evidence
+The value proposition is **explainability**: unlike a black-box classifier, every decision is
+traceable to the specific CRA evidence that triggered it, with a human-readable explanation and an
+audit trail suitable for review by an assessor.
 
-and produces:
+## Regulations modelled
 
-Declaration of Conformity (DoC)
+- **Cyber Resilience Act (CRA)** — essential cybersecurity requirements, SBOM, vulnerability
+  handling, secure updates, support period (Annex I / Annex V concepts).
+- **NIS2 Directive** — governance and risk-management concepts.
+- **EU AI Act** — high-risk transparency concepts (partial).
 
-or
+Alignment with EUCC and CERT-EU practice is a design goal, not a certified claim.
 
-Banned From Market
+## Repository structure
 
-with human-readable explanations.
-
-🧠 What OntoCRA-NS Does
-
-OntoCRA-NS performs the following workflow:
-
-Ingest product documentation (TXT / PDF → TXT)
-
-Neural extraction parses evidence related to CRA requirements
-
-Ontology adapter converts extracted evidence into instances in the OntoCRA ontology
-
-Pellet reasoner evaluates SWRL rules
-
-Compliance decision is generated
-
-Human-readable explanations are provided
-
-Auditor may add feedback, closing the neuro-symbolic loop
-
-🏛️ Regulations Covered
-
-Cyber Resilience Act (CRA)
-
-NIS2 Directive
-
-EU AI Act (high-risk AI transparency requirements)
-
-Supports alignment with EUCC and CERT-EU best practices
-
-📂 Repository Structure
+```
 OntoCRA-NS/
-│
 ├── ontology/
-│   ├── OntoCRA_holistic_with_rules_v3.owl   ← core ontology (OWL/SWRL)
-│   └── README_ontology.md                    ← optional
-│
+│   └── OntoCRA_holistic_with_rules_v3.owl   # OWL 2 ontology (RDF/XML):
+│                                             # 28 classes, 14 object properties,
+│                                             # 11 datatype properties, 7 SWRL rules
+│                                             # namespace: http://curium-project.eu/cra#
 ├── poc/
-│   ├── run_ontocra_ns_poc.py                 ← standard PoC evaluator
-│   ├── Phi2Mini.py                           ← example neural extractor
-│   └── utils/                                ← optional helper
-│
-├── examples/
-│   ├── technical_documentation.txt           ← sample CRA TD input
-│   ├── product_usecase1.txt
-│   └── product_usecase2.txt
-│
-├── docs/
-│   ├── architecture.png
-│   ├── flow_neuro_symbolic.png
-│   ├── ontotra_diagram.png
-│   └── presentation_slides/                  ← optional
-│
-├── LICENSE                                   ← MIT License
-├── CITATION.cff                              ← makes repo citable (DOI)
-├── README.md                                  ← this file
-└── .gitignore
+│   └── poc_V6.py                             # end-to-end evaluator (extract → reason → report)
+├── docs/                                     # sample product technical-documentation files
+│   ├── CyReA.txt                             #   compliant example (DoC granted)
+│   ├── CAC.txt                               #   non-compliant example (known exploited CVEs)
+│   ├── DEMF.txt
+│   ├── DPMA.txt
+│   ├── DPRA.txt
+│   └── PSTV.txt
+├── CITATION.cff                              # citation metadata (Zenodo-ready)
+├── LICENSE                                   # MIT
+└── README.md
+```
 
-🧩 Architecture
+## How it works
 
-The OntoCRA-NS framework uses a 5-layer neuro-symbolic architecture:
+```
+[ technical documentation (.txt) ]
+            │
+            ▼
+[ evidence extraction ]      keyword matcher today; LLM/NER-ready
+            │  →  { hasSBOM, hasTechnicalDocumentation, hasVulnerabilityHandlingProcess,
+            │       hasSecureDesignProcess, hasRiskAssessment, hasSecureUpdateMechanism,
+            │       supportPeriodYears }
+            ▼
+[ ontology adapter ]         creates a ProductWithDigitalElements individual + evidence individuals
+            │
+            ▼
+[ Pellet reasoner (OWLready2) ]   evaluates the 7 SWRL rules
+            │
+            ▼
+[ decision + reasons + explanation ]   DoC_Granted_Decision | BannedFromMarket_Decision  → PDF report
+```
 
-[Input Layer] → [Neural Layer] → [Ontology Adapter] → 
-[Symbolic Reasoning Layer] → [Explainable Output Layer]
+## Requirements
 
-🔸 1. Input Layer
+- Python ≥ 3.9
+- [`owlready2`](https://owlready2.readthedocs.io/) — ontology handling and Pellet reasoning
+- [`reportlab`](https://www.reportlab.com/) — PDF report generation
+- A **Java runtime (JRE/JDK)** — Pellet is invoked by OWLready2 and requires Java on the PATH
 
-Technical documentation
+> The keyword-based proof-of-concept does **not** require any ML libraries. `transformers` / `torch`
+> are only needed if you implement the optional LLM-based extractor described in the roadmap.
 
-SBOM (CycloneDX / SPDX)
+## Quick start
 
-Vulnerability reports (CVE / CISA KEV)
+```bash
+pip install owlready2 reportlab
+# ensure a Java runtime is installed and on PATH (e.g. `java -version`)
 
-Support lifecycle declarations
+cd poc
+python poc_V6.py
+```
 
-🔸 2. Neural Extraction Layer
+The script reads every `.txt` file in `docs/`, extracts evidence, runs the reasoner, prints each
+product's decision + reasons + explanation to the console, and writes
+`OntoCRA_NS_Compliance_Report.pdf`.
 
-Extracts CRA-relevant evidence, including:
+### Example output
 
-SBOM presence
-
-Technical documentation
-
-Secure design
-
-Secure update mechanisms
-
-Risk assessment
-
-Vulnerability handling
-
-Support period & obligations
-
-This can use:
-
-Small LLMs (Phi-3, Llama, Mistral)
-
-Custom NER models
-
-Rule-based extraction
-
-🔸 3. Ontology Adapter Layer
-
-Maps extracted evidence to ontology individuals using:
-
-OWLready2
-
-Auto-class creation if missing
-
-Data/object property assignment
-
-🔸 4. Symbolic Reasoning Layer
-
-Using:
-
-OWL2
-
-SWRL executable rules
-
-Pellet reasoner (via OWLready2)
-
-This layer produces:
-
-DoC_Granted_Decision
-
-BannedFromMarket_Decision
-
-and the associated Reason individuals.
-
-🔸 5. Explainable Output Layer
-
-Outputs:
-
-Compliance decision
-
-Structured reasons
-
-Exportable CSV/JSON
-
-Human audit trail
-
-🔍 Example Output
+```
 Product: CyReA
 Decision: DoC_Granted_Decision
-Reason: Reason_Compliant
+Reason:   Reason_Compliant
+Explanation: The product meets the modelled CRA essential and vulnerability requirements ...
+```
 
-Explanation:
-Product fulfills CRA essential and vulnerability requirements.
+## Current limitations
 
+Transparency matters more than marketing for a compliance tool, so the gaps are stated plainly:
 
-or
+- **The extractor is keyword-based, not an LLM.** It detects presence/absence of evidence terms and
+  a support-period figure. It does **not** yet parse CVE identifiers or Known-Exploited-Vulnerability
+  status from text, so the "banned due to exploited vulnerability" path must currently be supplied as
+  structured input rather than mined from prose.
+- **Human review is required.** Decisions are a decision-support first pass, not a conformity verdict.
+- **The PDF generator is minimal** and is being revised (date handling and the per-product heading).
+- **Scope is illustrative.** The 7 SWRL rules cover core CRA logic, not the full regulation.
 
-Product: CAC
-Decision: BannedFromMarket_Decision
-Reason: Reason_ExploitedVulnerability
+Contributions and issues addressing these points are welcome.
 
-Explanation:
-Product contains Known Exploited Vulnerability (CVE-2024-XXXX).
+## Roadmap
 
-🔧 How to Run the PoC
+- Replace the keyword extractor with a small LLM / NER evidence extractor.
+- Wire in CVE + CISA KEV lookup for real vulnerability evidence.
+- Expand SWRL rule coverage and add an explicit assessor sign-off / audit-trail record.
+- Add a machine-readable (JSON/CSV) result export alongside the PDF.
 
-Install dependencies:
+## Citation
 
-pip install owlready2
-pip install transformers torch  #only if using neural model
+If you use OntoCRA-NS, please cite it. Citation metadata is in [`CITATION.cff`](CITATION.cff);
+GitHub renders a "Cite this repository" button from it. A Zenodo DOI will be minted on the first
+tagged release (see the repository's release notes) and added here.
 
+```
+Cosic, J. (2026). OntoCRA-NS: A Neuro-Symbolic Framework for Explainable and Auditable
+Cybersecurity Compliance aligned with EU Regulatory Frameworks. https://github.com/jascosic/OntoCRA-NS
+```
 
-Run the script:
+## License
 
-python poc/run_ontocra_ns_poc.py
+Released under the [MIT License](LICENSE) — free to use, modify, and integrate into commercial and
+research tools, with attribution.
 
+## Acknowledgments
 
-(Optional) Run the neural extractor version:
-
-python poc/Phi2Mini.py
-
-
-Check outcomes in console and generated .csv.
-
-🔬 Use Cases
-
-OntoCRA-NS can be applied to:
-
-CRA compliance pre-assessment
-
-Automated DoC generation
-
-Supplier and supply-chain cybersecurity evaluation
-
-Secure update lifecycle verification
-
-Vulnerability management
-
-EUCC readiness checks
-
-NIS2 governance maturity assessment
-
-Technical documentation validation
-
-📘 Academic Citation
-Cosic, J. (2025). OntoCRA-NS: A Neuro-Symbolic Framework for 
-Explainable and Auditable Cybersecurity Compliance 
-Aligned with EU Regulatory Frameworks.
-https://github.com/<username>/OntoCRA-NS
-
-
-(Replace with Zenodo DOI once you generate it.)
-
-📜 License
-
-This project is licensed under the MIT License.
-You are free to use, modify, and integrate it into commercial and research tools.
-
-🙏 Acknowledgments
-
-OntoCRA-NS research has been developed in the context of EU-funded projects related to cybersecurity compliance automation and risk-based governance.
-
-💬 Contact
-
-For questions, collaboration, or integration:
-
-Open an Issue on GitHub
-
-Or contact the main author (email in your IEEE paper)
+Developed in the context of EU-funded work on cybersecurity-compliance automation and risk-based
+governance. OntoCRA-NS builds on a longer line of work by the author on digital chain of custody and
+evidence integrity.

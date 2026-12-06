@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "OntoCRA-NS: A Neuro-Symbolic Framework for Explainable and Auditable Cybersecurity Compliance"
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: "Cosic"
+    given-names: "Jasmin"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # <-- add your ORCID iD
+repository-code: "https://github.com/jascosic/OntoCRA-NS"
+url: "https://github.com/jascosic/OntoCRA-NS"
+abstract: >-
+  OntoCRA-NS is a neuro-symbolic compliance-assessment framework for Products with
+  Digital Elements under the EU Cyber Resilience Act (CRA), with concepts for the NIS2
+  Directive and the EU AI Act. It combines an OWL 2 ontology and SWRL rules, evaluated by
+  the Pellet reasoner, with an evidence-extraction front end, producing explainable and
+  auditable compliance decisions (Declaration of Conformity or Banned From Market) together
+  with human-readable reasons.
+keywords:
+  - "Cyber Resilience Act"
+  - CRA
+  - NIS2
+  - "EU AI Act"
+  - Ontology
+  - OWL
+  - SWRL
+  - "Neuro-Symbolic AI"
+  - "Compliance Automation"
+  - "Explainable AI"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-06"
+# After your first Zenodo release, uncomment and insert the DOI Zenodo mints:
+# doi: "10.5281/zenodo.XXXXXXX"
